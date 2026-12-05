@@ -14,6 +14,16 @@ covering the food service, the closed doors, the laptop that is now a bed, and t
 [![competition](https://img.shields.io/badge/competition-one--line--only--cat--review-green)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 [![prize](https://img.shields.io/badge/prize-%242%20%2F%201%20place-orange)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 
+## Program
+
+The repository is a make.fun `program/v1` entry. `main.py` writes the line to
+`/output/entry.txt`:
+
+```
+python3 main.py            # writes /output/entry.txt (112 chars, gate-valid)
+python3 main.py ./entry.txt   # or write to a path of your choosing
+```
+
 ## Why this one
 
 It skips the can-opener and empty-bowl material the bounty warns against, and lets one
