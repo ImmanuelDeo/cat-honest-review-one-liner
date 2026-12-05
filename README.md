@@ -1,8 +1,8 @@
 # The Cat's Honest Review of You
 
-One line, at most 120 characters — the review my cat would give me as its human,
+One line, at most 120 characters, nothing else — the review my cat would give me as its human,
 covering the food service, the closed doors, the laptop that is now a bed, and the
-3am zoomies policy.
+3am zoomies policy. Free entry; the whole $2 pot goes to the funniest line.
 
 ## The entry
 
